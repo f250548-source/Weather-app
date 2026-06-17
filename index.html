@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkyCast // Weather Insights</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="theme-default"> <div class="dashboard-container">
+        <header class="search-box">
+            <input type="text" id="city-input" placeholder="Enter city name..." autocomplete="off">
+            <button id="search-btn">Search</button>
+            <button id="location-btn" title="Use Current Location">Location</button>
+        </header>
+
+        <div id="loading-state" class="state-msg hidden">Fetching local troposphere data...</div>
+        <div id="error-state" class="state-msg hidden"> City not found. Please try again.</div>
+
+        <main id="weather-card" class="weather-card hidden">
+            <div class="card-header">
+                <h1 id="city-name">London, GB</h1>
+                <button id="unit-toggle" class="toggle-btn" data-unit="C">°C</button>
+            </div>
+
+            <div class="main-display">
+                <img id="weather-icon" src="https://openweathermap.org/img/wn/10d@2x.png" alt="Weather condition">
+                <div class="temp-container">
+                    <span id="temperature">15</span><span class="unit-label">°</span>
+                </div>
+                <h3 id="weather-condition">Moderate Rain</h3>
+            </div>
+
+            <section class="stats-grid">
+                <div class="stat-item">
+                    <span class="stat-label">Humidity</span>
+                    <span id="humidity-val" class="stat-value">82%</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Wind Speed</span>
+                    <span id="wind-val" class="stat-value">4.6 m/s</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
